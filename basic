@@ -1,0 +1,9 @@
+# Demonstrating data types in Python
+student_age = 20 # Integer
+average_score = 75.8 # Float
+student_name = "Alice" # String
+is_enrolled = True # Boolean
+print(type(student_age))
+print(type(average_score))
+print(type(student_name))
+print(type(is_enrolled))
